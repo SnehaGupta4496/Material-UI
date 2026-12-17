@@ -14,6 +14,8 @@ API: OpenWeatherMap Current Weather API
 Project Structure
 text
 
+
+
 Material UI/
 ├── package.json
 └── mini-project-react/
@@ -28,6 +30,8 @@ Material UI/
         ├── InfoBox.jsx       # Material UI Card displaying weather details & dynamic media
         ├── InfoBox.css
         └── main.jsx
+
+
 Getting Started
 Prerequisites
 Node.js
